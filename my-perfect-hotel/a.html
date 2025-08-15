@@ -1,0 +1,58 @@
+<html>
+<head>
+<title>www.layabox.com</title>
+<meta charset="utf-8"/>
+<meta content="webkit" name="renderer"/>
+<meta content="width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0,user-scalable=no" name="viewport"/>
+<meta content="yes" name="apple-mobile-web-app-capable"/>
+<meta content="true" name="full-screen"/>
+<meta content="true" name="x5-fullscreen"/>
+<meta content="true" name="360-fullscreen"/>
+<meta name="laya" screenorientation="landscape"/>
+<meta content="0" http-equiv="expires"/>
+<meta content="IE=edge,chrome=1" http-equiv="X-UA-Compatible"/>
+<meta content="0" http-equiv="expires"/>
+<meta content="no-siteapp" http-equiv="Cache-Control"/>
+</head>
+<body>
+<script type="text/javascript">
+     
+     function playVideoAd(call) {
+        window.parent.showVideoAd1(call);
+    }
+
+    function showInterAd() {
+        window.parent.showInter1();
+    }
+
+     </script>
+<script type="text/javascript">
+            function loadLib(url) {
+                var script = document.createElement("script");
+                script.async = false;
+                script.src = url;
+                document.body.appendChild(script);
+            }
+    </script>
+<script>/**
+ * 设置LayaNative屏幕方向，可设置以下值
+ * landscape           横屏
+ * portrait            竖屏
+ * sensor_landscape    横屏(双方向)
+ * sensor_portrait     竖屏(双方向)
+ */
+window.screenOrientation = "portrait";
+//-----libs-begin-----
+loadLib("libs/min/laya.core.min.js")
+loadLib("libs/min/laya.d3.min.js")
+loadLib("libs/min/fairygui.min.js")
+// loadLib("libs/min/fnsdk.min.js")
+loadLib("libs/min/laya.physics3D.min.js")
+//-----libs-end-------
+
+loadLib("js/bundle.js");
+</script>
+</body>
+<script>
+</script>
+</html>
